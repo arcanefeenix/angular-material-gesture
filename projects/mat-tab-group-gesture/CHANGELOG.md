@@ -1,3 +1,6 @@
+### 22.1.0 (2026-12-22)
+* Widened peer dependency ranges to ^22.0.0 (any Angular 22.x)
+
 ### 22.0.0 (2026-10-16)
 * Updated to support Angular 22
 
