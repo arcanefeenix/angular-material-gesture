@@ -5,7 +5,7 @@
   "homepage": "https://github.com/arcanefeenix/angular-material-gesture/tree/master/projects/mat-tab-group-gesture",
   "author": "Brandon McWhirter <brandon@arcanefeenix.com> (https://github.com/arcanefeenix)",
   "repository": {
-    "url": "git+https://github.com/arcanefeenix/angular-material-gesture.git#master"
+    "url": "git+https://github.com/arcanefeenix/angular-material-gesture.git"
   },
   "peerDependencies": {
     "@angular/common": "^22.0.0",
